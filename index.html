@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tailwind-website</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Header Section with Logo -->
+<div class="bg-blue-200 flex items-center justify-between px-6 py-4">
+  <img class="w-32 cursor-pointer" src="./img/logo.png" alt="logo">
+</div>
+
+<!-- Navbar -->
+<nav class="bg-gray-500">
+  <ul class="flex items-center justify-center space-x-8 py-3">
+    <li class="list-none">
+      <h3 class="text-slate-100 font-semibold">LASER VISION CORRECTION CENTER</h3>
+    </li>
+    <li class="list-none">
+      <a class="text-slate-100 hover:text-white transition px-2" href="">Home</a>
+    </li>
+    <li class="list-none">
+      <a class="text-gray-800 hover:text-slate-100 transition px-2" href="#about">About</a>
+    </li>
+    <li class="list-none">
+      <a class="text-gray-800 hover:text-slate-100 transition px-2" href="#our">OUR PRACTICE</a>
+    </li>
+    <li class="list-none">
+      <a class="text-gray-800 hover:text-slate-100 transition px-2" href="#cnt">Contact</a>
+    </li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<div class="relative md:h-[60vh] md:w-full bg-cover bg-center" style="background-image: url('https://www.exetereye.co.uk/wp-content/uploads/Exeter-Eye-the-opthalmology-experts-slider-900x272.jpg');">
+  <div class="relative z-10 flex flex-col justify-center h-full pl-12 text-gray-700">
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+      YOU'VE GOT<br>OPTIONS
+    </h1>
+    <p class="mt-4 text-lg md:text-xl max-w-md">
+      No glasses. No contacts.<br>
+      The safe and easy way.
+    </p>
+   <!-- Trigger Button -->
+<label for="consultationModal" 
+       class="mt-6 inline-block text-lg underline text-blue-600 hover:text-gray-600 cursor-pointer">
+  Schedule A Free Consultation >>
+</label>
+
+<!-- Hidden Checkbox (controls modal) -->
+<input type="checkbox" id="consultationModal" class="peer hidden" />
+
+<!-- Modal -->
+<div class="fixed inset-0 bg-black bg-opacity-50 hidden peer-checked:flex items-center justify-center z-50">
+  <div class="bg-white rounded-2xl shadow-lg w-full max-w-lg p-6 relative">
+    
+    <!-- Close Button -->
+    <label for="consultationModal" 
+           class="absolute top-3 right-3 text-gray-500 hover:text-black text-xl cursor-pointer">
+      &times;
+    </label>
+
+    <!-- Modal Content -->
+    <h2 class="text-2xl font-bold text-center mb-4">Book Your Free Consultation</h2>
+    <form class="space-y-4">
+      <div>
+        <label class="block text-gray-700">Full Name</label>
+        <input type="text" class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+      <div>
+        <label class="block text-gray-700">Email</label>
+        <input type="email" class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+      <div>
+        <label class="block text-gray-700">Phone Number</label>
+        <input type="tel" class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+      <div>
+        <label class="block text-gray-700">Preferred Date</label>
+        <input type="date" class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+      </div>
+      <button type="submit" 
+              class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition">
+        Submit
+      </button>
+    </form>
+  </div>
+</div>
+
+  </div>
+</div>
+
+        
+
+          <section id="about" class="bg-blue-50 py-16">
+  <div  class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+    
+   <!-- Box 1 -->
+    <div class="relative bg-blue-200  rounded shadow pt-12">
+       <!-- Half Circle Behind -->
+      <div class="absolute -top-12 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-blue-200 rounded-full flex items-center justify-center">
+        <i class="fas fa-glasses text-2xl text-blue-800"></i>
+      </div>
+      <h3 class="mt-2 text-xl font-semibold text-blue-900">Safest non-cutting procedure</h3>
+      <p class="mt-3 text-sm text-blue-800">
+       Our advanced laser vision correction techniques are designed with your safety in mind. Using non-cutting, bladeless methods, we ensure a gentle and precise procedure that minimizes risk and promotes faster healing, giving you peace of mind throughout your treatment.
+      </p>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="relative bg-blue-200 p-6 rounded shadow pt-12">
+      <div class="absolute -top-12 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-blue-200 rounded-full flex items-center justify-center">
+        <i class="fas fa-star-of-life text-2xl text-blue-800"></i>
+      </div>
+      <h3 class="mt-2 text-xl font-semibold text-blue-900">World-class specialists</h3>
+      <p class="mt-3 text-sm text-blue-800">
+       Your eyes deserve the best care, and our team of highly trained ophthalmologists and vision experts deliver just that. With years of experience and international recognition, our specialists bring unmatched skill and dedication to restoring your vision with excellence.
+      </p>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="relative bg-blue-200 p-6 rounded shadow pt-12">
+      <div class="absolute -top-12 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-blue-200 rounded-full flex items-center justify-center">
+        <i class="fas fa-eye text-2xl text-blue-800"></i>
+      </div>
+      <h3 class="mt-2 text-xl font-semibold text-blue-900">Affordable plans</h3>
+      <p class="mt-3 text-sm text-blue-800">
+       Clear vision should be accessible to everyone. That’s why we provide flexible and affordable plans without compromising on quality. Our goal is to make advanced laser treatments available to all patients, so you can enjoy a better life with clear sight at a price that fits your budget.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-gray-200 py-10">
+  <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-8 px-6">
+    
+    <!-- Left Image -->
+    <div class="w-full md:w-1/4">
+      <img src="data:image/jpeg;base64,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" 
+           alt="Doctor" 
+           class="rounded-md shadow-md rotate-3 ml-16">
+    </div>
+
+    <!-- Text Section -->
+    <div class="w-full md:w-2/4">
+      <h4 class="text-sm text-gray-600 uppercase">SF LASIK Eye Surgeon</h4>
+      <h2 class="text-2xl font-bold text-gray-800">Dr. Meghan Charles</h2>
+      <p class="mt-3 text-gray-700 leading-relaxed">
+        Dr. Meghan Charles is a highly respected LASIK eye surgeon with over a decade of experience in advanced vision correction procedures. She is dedicated to providing patients with safe, effective, and personalized treatment plans, helping thousands achieve clearer vision without glasses or contacts. Known for her compassionate care and precision, Dr. Charles combines cutting-edge technology with a patient-first approach to deliver outstanding results.
+      </p>
+      <a href="#" class="mt-3 inline-block text-blue-700 hover:underline">
+        More About Dr. Charles >>
+      </a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="w-full md:w-1/4 relative">
+      <img src="https://retinaspecialityhospital.com/wp-content/uploads/2024/03/2150801435-1024x683.jpg" 
+           alt="LASIK Magazine" 
+           class="shadow-lg transform rotate-3 mr-12">
+    </div>
+  </div>
+
+  <!-- Highlight strip -->
+  <div class="bg-blue-100 py-3 mt-6 text-center">
+    <p class="text-lg text-gray-700 font-medium">
+      Voted by LASIK Magazine as <span class="font-semibold">“Best LASIK Center”</span>
+    </p>
+  </div>
+</section>
+<div id="our" class="max-w-xl mx-auto p-6 bg-white rounded-xl shadow-lg">
+  <!-- Slides container -->
+  <div class="relative overflow-hidden rounded-lg">
+    <!-- Slide 1 -->
+    <input type="radio" name="slider" id="s1" class="hidden peer/s1" checked>
+    <div class="peer-checked/s1:block hidden">
+      <img src="./img/slide1.jpg" class="rounded-lg mx-auto" alt="Slide 1">
+      <p class="text-center text-gray-700 mt-2">Patient Success Stories</p>
+    </div>
+
+    <!-- Slide 2 -->
+    <input type="radio" name="slider" id="s2" class="hidden peer/s2">
+    <div class="peer-checked/s2:block hidden">
+      <img src="./img/24_7.jpeg" class="rounded-lg mx-auto" alt="Slide 2">
+      <p class="text-center text-gray-700 mt-2">24/7 Support</p>
+    </div>
+
+    <!-- Slide 3 -->
+    <input type="radio" name="slider" id="s3" class="hidden peer/s3">
+    <div class="peer-checked/s3:block hidden">
+      <img src="./img/slide3.jpeg" class="rounded-lg mx-auto" alt="Slide 3">
+      <p class="text-center text-gray-700 mt-2">Free Consultation Promo</p>
+    </div>
+  </div>
+
+  <!-- Navigation Dots -->
+  <div class="flex justify-center mt-4 space-x-3">
+    <label for="s1" class="w-3 h-3 bg-gray-400 rounded-full cursor-pointer hover:bg-blue-500"></label>
+    <label for="s2" class="w-3 h-3 bg-gray-400 rounded-full cursor-pointer hover:bg-blue-500"></label>
+    <label for="s3" class="w-3 h-3 bg-gray-400 rounded-full cursor-pointer hover:bg-blue-500"></label>
+  </div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6 max-w-7xl mx-auto">
+  
+  <!-- Video 1 -->
+  <div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl shadow-lg">
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/UvjJ5Qj-lY4?si=QuhpL1ZchKYco2Be" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+  <!-- Video 2 -->
+  <div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl shadow-lg">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZVIqGRdYquU?si=IUQI0rIgCRFr4ewY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  </div>
+
+  <!-- Video 3 -->
+  <div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl shadow-lg">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/XPDVmBg5DeE?si=j2vFMpQ8wBVm-CwT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+</div>
+
+
+<!-- Footer Section -->
+<footer id="cnt" class="bg-gray-900 text-gray-300 py-10">
+  <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+
+    <!-- Column 1: Contact Info -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Contact</h3>
+      <p><i class="fas fa-phone-alt mr-2 text-blue-400"></i> +91 98765 43210</p>
+      <p><i class="fas fa-envelope mr-2 text-blue-400"></i> contact@lasikcenter.com</p>
+      <p><i class="fas fa-map-marker-alt mr-2 text-blue-400"></i> 123 Eye Street, Kochi, India</p>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-blue-400">Home</a></li>
+        <li><a href="#" class="hover:text-blue-400">About</a></li>
+        <li><a href="#" class="hover:text-blue-400">Services</a></li>
+        <li><a href="#" class="hover:text-blue-400">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Social -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Follow Us</h3>
+      <div class="flex space-x-4">
+        <a href="#" class="text-blue-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-blue-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-blue-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-blue-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="mt-10 border-t border-gray-700 pt-4 text-center text-sm text-gray-400">
+    © 2025 LASIK Eye Center. All rights reserved.
+  </div>
+</footer>
+
+  
+</body>
+</html>
